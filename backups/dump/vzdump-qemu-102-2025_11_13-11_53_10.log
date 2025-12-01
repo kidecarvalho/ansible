@@ -1,0 +1,41 @@
+2025-11-13 11:53:10 INFO: Starting Backup of VM 102 (qemu)
+2025-11-13 11:53:10 INFO: status = running
+2025-11-13 11:53:10 INFO: backup mode: stop
+2025-11-13 11:53:10 INFO: ionice priority: 7
+2025-11-13 11:53:10 INFO: VM Name: FedoraServer1
+2025-11-13 11:53:10 INFO: include disk 'scsi0' 'local-lvm:vm-102-disk-1' 32G
+2025-11-13 11:53:10 INFO: include disk 'efidisk0' 'local-lvm:vm-102-disk-0' 4M
+2025-11-13 11:53:10 INFO: stopping virtual guest
+2025-11-13 11:53:14 INFO: creating vzdump archive '/mnt/pve/backups/dump/vzdump-qemu-102-2025_11_13-11_53_10.vma.gz'
+2025-11-13 11:53:14 INFO: starting kvm to execute backup task
+2025-11-13 11:53:16 INFO: started backup task '033f0375-ebb2-44ad-939d-e865e2a63e12'
+2025-11-13 11:53:16 INFO: resuming VM again after 6 seconds
+2025-11-13 11:53:19 INFO:   2% (663.4 MiB of 32.0 GiB) in 3s, read: 221.1 MiB/s, write: 23.1 MiB/s
+2025-11-13 11:53:33 INFO:   6% (2.1 GiB of 32.0 GiB) in 17s, read: 103.1 MiB/s, write: 22.2 MiB/s
+2025-11-13 11:53:36 INFO:   8% (2.7 GiB of 32.0 GiB) in 20s, read: 204.1 MiB/s, write: 22.2 MiB/s
+2025-11-13 11:53:46 INFO:   9% (2.9 GiB of 32.0 GiB) in 30s, read: 23.2 MiB/s, write: 23.2 MiB/s
+2025-11-13 11:53:58 INFO:  10% (3.2 GiB of 32.0 GiB) in 42s, read: 28.4 MiB/s, write: 27.4 MiB/s
+2025-11-13 11:54:13 INFO:  11% (3.6 GiB of 32.0 GiB) in 57s, read: 25.4 MiB/s, write: 18.2 MiB/s
+2025-11-13 11:54:16 INFO:  19% (6.4 GiB of 32.0 GiB) in 1m, read: 956.8 MiB/s, write: 15.8 MiB/s
+2025-11-13 11:54:19 INFO:  20% (6.4 GiB of 32.0 GiB) in 1m 3s, read: 18.1 MiB/s, write: 18.1 MiB/s
+2025-11-13 11:54:34 INFO:  21% (6.7 GiB of 32.0 GiB) in 1m 18s, read: 19.1 MiB/s, write: 19.1 MiB/s
+2025-11-13 11:54:49 INFO:  22% (7.1 GiB of 32.0 GiB) in 1m 33s, read: 22.7 MiB/s, write: 22.7 MiB/s
+2025-11-13 11:55:01 INFO:  31% (10.1 GiB of 32.0 GiB) in 1m 45s, read: 260.1 MiB/s, write: 19.0 MiB/s
+2025-11-13 11:55:07 INFO:  32% (10.2 GiB of 32.0 GiB) in 1m 51s, read: 24.8 MiB/s, write: 24.8 MiB/s
+2025-11-13 11:55:22 INFO:  33% (10.6 GiB of 32.0 GiB) in 2m 6s, read: 22.5 MiB/s, write: 22.5 MiB/s
+2025-11-13 11:55:37 INFO:  34% (10.9 GiB of 32.0 GiB) in 2m 21s, read: 21.8 MiB/s, write: 21.7 MiB/s
+2025-11-13 11:55:48 INFO:  37% (12.0 GiB of 32.0 GiB) in 2m 32s, read: 101.6 MiB/s, write: 18.5 MiB/s
+2025-11-13 11:55:51 INFO:  43% (13.9 GiB of 32.0 GiB) in 2m 35s, read: 650.1 MiB/s, write: 17.7 MiB/s
+2025-11-13 11:56:00 INFO:  44% (14.1 GiB of 32.0 GiB) in 2m 44s, read: 22.8 MiB/s, write: 22.8 MiB/s
+2025-11-13 11:56:14 INFO:  45% (14.4 GiB of 32.0 GiB) in 2m 58s, read: 22.8 MiB/s, write: 22.8 MiB/s
+2025-11-13 11:56:30 INFO:  46% (14.7 GiB of 32.0 GiB) in 3m 14s, read: 20.8 MiB/s, write: 20.8 MiB/s
+2025-11-13 11:56:47 INFO:  47% (15.1 GiB of 32.0 GiB) in 3m 31s, read: 19.8 MiB/s, write: 19.6 MiB/s
+2025-11-13 11:57:02 INFO:  48% (15.4 GiB of 32.0 GiB) in 3m 46s, read: 21.0 MiB/s, write: 21.0 MiB/s
+2025-11-13 11:57:19 INFO:  49% (15.7 GiB of 32.0 GiB) in 4m 3s, read: 20.0 MiB/s, write: 19.4 MiB/s
+2025-11-13 11:57:22 INFO:  74% (23.9 GiB of 32.0 GiB) in 4m 6s, read: 2.7 GiB/s, write: 0 B/s
+2025-11-13 11:57:25 INFO: 100% (32.0 GiB of 32.0 GiB) in 4m 9s, read: 2.7 GiB/s, write: 120.0 KiB/s
+2025-11-13 11:57:25 INFO: backup is sparse: 26.98 GiB (84%) total zero data
+2025-11-13 11:57:25 INFO: transferred 32.00 GiB in 249 seconds (131.6 MiB/s)
+2025-11-13 11:57:25 INFO: archive file size: 3.00GB
+2025-11-13 11:57:25 INFO: adding notes to backup
+2025-11-13 11:57:26 INFO: Finished Backup of VM 102 (00:04:16)
